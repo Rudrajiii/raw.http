@@ -1,0 +1,22 @@
+├── src/
+│   └── com/
+│       └── raw/
+│           └── httpserver/
+│               │
+│               ├── Main.java
+│               │
+│               ├── server/
+│               │   ├── TcpServer.java
+│               │   ├── ClientHandler.java
+│               │
+│               ├── http/
+│               │   ├── httpRequest.java
+│               │   ├── httpResponse.java
+│               │   └── httpParser.java
+│               │
+│               ├── routing/
+│               │   └── Router.java
+│               │
+│               └── util/
+│                   └── IOUtils.java
+

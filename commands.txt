@@ -1,0 +1,8 @@
+dir /s /b src\*.java > sources.txt
+javac -d out @sources.txt
+java -cp out com.raw.httpserver.Main
+
+OR 
+
+javac -d out src\com\raw\httpserver\Main.java src\com\raw\httpserver\http\*.java src\com\raw\httpserver\server\*.java
+java -cp out com.raw.httpserver.Main
